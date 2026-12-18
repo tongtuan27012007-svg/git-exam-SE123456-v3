@@ -20,11 +20,7 @@ using Git in real-world scenarios.
 
 The repository initially contains the following files:
 
-\- README.md
+\- README.md (main documentation)
 
-\- Notes may be added during development
-
-
-
-\---
+\- Notes may be added during development (hotfix update)
 
